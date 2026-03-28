@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ShopEasy</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <h2 class="logo">ShopEasy</h2>
+
+    <input type="text" placeholder="Search..." class="search">
+
+    <div class="nav-right">
+        <a href="#">Home</a>
+        <a href="#"></a>
+        <a href="cart.html">
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cart-count">0</span>
+        </a>
+    </div>
+</header>
+
+<div class="categories">
+    <button onclick="filterProducts('all')">All</button>
+    <button onclick="filterProducts('electronics')">Electronics</button>
+    <button onclick="filterProducts('clothing')">Clothing</button>
+    <button onclick="filterProducts('accessories')">Accessories</button>
+</div>
+
+<section class="products" id="product-list"></section>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

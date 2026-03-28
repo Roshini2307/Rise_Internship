@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Checkout</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <h2 class="logo">ShopEasy</h2>
+</header>
+
+<section class="payment-container">
+    <div class="payment-box">
+
+        <h2>Checkout</h2>
+
+        <div class="payment-section">
+            <h3>Payment Method</h3>
+            <label><input type="radio" name="pay"> UPI</label>
+            <label><input type="radio" name="pay"> Card</label>
+            <label><input type="radio" name="pay"> Net Banking</label>
+            <label><input type="radio" name="pay"> Cash on Delivery</label>
+        </div>
+
+        <div class="payment-section">
+            <h3>Delivery Address</h3>
+            <input type="text" placeholder="Full Name">
+            <input type="text" placeholder="Address">
+            <input type="text" placeholder="City">
+            <input type="text" placeholder="Pincode">
+        </div>
+
+        <button onclick="placeOrder()">Place Order</button>
+
+    </div>
+</section>
+
+<script>
+function placeOrder() {
+    alert("Order placed successfully!");
+}
+</script>
+
+</body>
+</html>
